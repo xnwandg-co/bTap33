@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Danh sách sản phẩm</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Cửa hàng phụ kiện</h1>
+
+    <div class="search" role="search">
+      <input id="q" type="search" placeholder="Tìm kiếm" aria-label="Tìm theo tên sản phẩm" maxlength="100" autocomplete="off">
+      <button id="clear" type="button">Xóa</button>
+    </div>
+
+    <p id="count" class="count" aria-live="polite"></p>
+    <div id="error" class="error" role="alert" hidden></div>
+    <section id="list" class="grid" aria-label="Danh sách sản phẩm"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
